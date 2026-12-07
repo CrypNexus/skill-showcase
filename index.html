@@ -1,0 +1,126 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8" />
+<meta name="viewport" content="width=device-width, initial-scale=1.0" />
+<title>Skill Showcase — See What I Can Build</title>
+<link rel="stylesheet" href="style.css" />
+</head>
+<body>
+  <header class="hero">
+    <div class="hero-inner">
+      <p class="tag">Made for Creative Lines · Class 6 · Bangladesh 🇧🇩</p>
+      <h1>Skill Showcase</h1>
+      <p class="sub">Four things I can build for you, all in one page — no API key, no money, works offline.</p>
+      <nav class="jump">
+        <a href="#calculator">🧮 Calculator</a>
+        <a href="#colors">🎨 Colors</a>
+        <a href="#facts">😄 Facts</a>
+        <a href="#draw">🖌️ Draw</a>
+      </nav>
+    </div>
+  </header>
+
+  <main>
+    <!-- CALCULATOR -->
+    <section class="card" id="calculator">
+      <div class="card-head">
+        <span class="icon">🧮</span>
+        <div>
+          <h2>Calculator</h2>
+          <p class="hint">Type two numbers, pick an operation, get the answer.</p>
+        </div>
+      </div>
+
+      <div class="calc-grid">
+        <label>First number
+          <input type="number" id="numA" placeholder="0" step="any" />
+        </label>
+        <label>Second number
+          <input type="number" id="numB" placeholder="0" step="any" />
+        </label>
+      </div>
+
+      <div class="ops" role="group" aria-label="Operations">
+        <button class="op" data-op="add">+ Add</button>
+        <button class="op" data-op="sub">− Subtract</button>
+        <button class="op" data-op="mul">× Multiply</button>
+        <button class="op" data-op="div">÷ Divide</button>
+      </div>
+
+      <p class="result" id="calcResult">Answer will appear here.</p>
+    </section>
+
+    <!-- COLORS -->
+    <section class="card" id="colors">
+      <div class="card-head">
+        <span class="icon">🎨</span>
+        <div>
+          <h2>Color Changer</h2>
+          <p class="hint">Paint the page. Tap a swatch or pick your own color.</p>
+        </div>
+      </div>
+
+      <div class="swatches" id="swatches">
+        <button class="swatch" style="--c:#0f172a" data-color="#0f172a" aria-label="Navy"></button>
+        <button class="swatch" style="--c:#7c3aed" data-color="#7c3aed" aria-label="Purple"></button>
+        <button class="swatch" style="--c:#0e7490" data-color="#0e7490" aria-label="Teal"></button>
+        <button class="swatch" style="--c:#166534" data-color="#166534" aria-label="Green"></button>
+        <button class="swatch" style="--c:#b91c1c" data-color="#b91c1c" aria-label="Red"></button>
+        <button class="swatch" style="--c:#a16207" data-color="#a16207" aria-label="Gold"></button>
+      </div>
+
+      <div class="color-row">
+        <label class="picker-label">Custom color
+          <input type="color" id="colorPicker" value="#1e3a8a" />
+        </label>
+        <button class="ghost" id="colorReset">Reset</button>
+      </div>
+    </section>
+
+    <!-- FACTS -->
+    <section class="card" id="facts">
+      <div class="card-head">
+        <span class="icon">😄</span>
+        <div>
+          <h2>Fun Facts</h2>
+          <p class="hint">Random facts about Bangladesh, space, animals and technology.</p>
+        </div>
+      </div>
+
+      <p class="fact-box" id="factText">Press the button to learn something new.</p>
+      <button class="primary" id="factBtn">Give me a fact</button>
+    </section>
+
+    <!-- DRAW -->
+    <section class="card" id="draw">
+      <div class="card-head">
+        <span class="icon">🖌️</span>
+        <div>
+          <h2>Drawing Pad</h2>
+          <p class="hint">Draw with your mouse or finger. Works on phones too.</p>
+        </div>
+      </div>
+
+      <div class="draw-controls">
+        <label>Brush
+          <input type="color" id="brushColor" value="#38bdf8" />
+        </label>
+        <label>Size
+          <input type="range" id="brushSize" min="2" max="30" value="6" />
+        </label>
+        <button class="ghost" id="clearPad">Clear</button>
+      </div>
+
+      <canvas id="pad" width="900" height="460" aria-label="Drawing canvas"></canvas>
+    </section>
+  </main>
+
+  <footer>
+    <p>Built with HTML, CSS and JavaScript — no frameworks, no API keys, no cost.</p>
+    <p class="small">© <span id="year"></span> Creative Lines · Skill Showcase</p>
+  </footer>
+
+  <script src="script.js"></script>
+</body>
+</html>
